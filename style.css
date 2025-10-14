@@ -4,17 +4,117 @@
 .header{
     width: 100%;
     height: 35px;
-    background-color: violet;
 }
 .header-texts{
     width: 75%;
     height: 35px;
-    background-color: blue;
+    background-color: #eee;
     float: left;
 }
 .header-icons{
     width: 25%;
     height: 35px;
-    background-color: green;
+    background-color: #eee;
     float: left;
 }   
+.header-texts-ul{
+    list-style-type: none;
+    float: left;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    padding-left: 10px;
+    padding-top: 4px;
+}
+.header-icons-ul{
+    list-style-type: none;
+    float: left;
+    padding-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    margin-left: 10px;
+    padding-top: 4px;
+}
+.header-font-icon{
+    border: 1px solid #eee; 
+    border-radius: 100%; 
+    text-align: center; 
+    background-color: #fff; 
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+}
+.header-theme-icon{
+    border: 1px solid black; 
+    border-radius: 100%;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+    color: white;
+}
+.logo-section{
+    width: 100%;
+    height: 110px;
+    background-color: white;
+}
+.graded-img{
+    width: 20%;
+    padding-top: 5px;
+    float: left;
+    padding-left: 19px;
+    background-color: white;
+    height: 100px;
+}
+.univlkologo{
+    width: 60%;
+    text-align: center;
+    padding-top: 5px;
+    float:left;
+    background-color:white;
+    height: 100px;
+}
+.NAAClogo{
+    width: 18%;
+    text-align: right;
+    background-color: white;
+    float: left;
+    height: 100px;
+    padding-right: 10px;
+    padding-top: 8px;
+}
+.navbar{
+    width: 100%;
+    height: 48px;
+    background-color: #003c72;
+}
+.navbar-ul{
+    float: left;
+    list-style: none;
+    color: white;
+    padding-left: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    padding-top: 3px;
+}
+.hero-section{
+    width: 100%;
+    height: 550px;
+    background-color: pink;
+}
+.education-nav{
+    width: 16.5%;
+    height: 490px;
+    background-color: red;
+}
+.slateimg{
+    width:100%;
+    padding-top: 5px;
+}
+.education-nav-ul{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    list-style: none;
+    padding-left: 10px;
+    padding-top: 5px;
+}
